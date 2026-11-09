@@ -123,7 +123,7 @@ scripts/evaluate.sh →  nDTW / content score / style score
 
 
 ## Citation
-If you find this work useful or use this code in your research, please consider citing the following paper.
+If you find this work useful or use this code in your research, please consider citing the following paper or giving us a star!
 
 ```bibtex
 @article{
