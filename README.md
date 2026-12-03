@@ -38,7 +38,7 @@ Main dependencies: PyTorch, torchvision, accelerate, numpy, Pillow, matplotlib, 
 
 ## Data & Checkpoints
 
-Request access via [Google Drive](https://drive.google.com/drive/folders/11hZj06JCcMAIFrA8MwBeZ1Jg8UU2u7Ac) or leave a message on GitHub Issues (responses may be delayed).
+Request access via [Google Drive](https://drive.google.com/drive/folders/11hZj06JCcMAIFrA8MwBeZ1Jg8UU2u7Ac) or leave a message on GitHub Issues. The datasets and pretrained model weights are provided exclusively for academic research and non-commercial purposes. If you find our datasets or pretrained model weights useful, please consider giving this repository a star ⭐ or citing our paper.
 
 After downloading, place the files under `data_ckpt/` as follows:
 
